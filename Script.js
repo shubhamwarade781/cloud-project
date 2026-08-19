@@ -13,7 +13,7 @@ function showMessage(courseName) {
     alert(
         "Thank you for your interest in " +
         courseName +
-        "!\nOur institute team will contact you soon."
+        "!\nOur institute team will contact you soon....."
     );
 }
 

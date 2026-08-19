@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Future Institute</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Bright Future Institute</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Bright Future Institute</h1>
+            <p>
+                Learn Today, Build Tomorrow and Create Your Bright Future.
+            </p>
+            <a href="#courses" class="btn">Explore Courses</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2>About Our Institute</h2>
+
+        <div class="about-content">
+            <div>
+                <h3>Quality Education</h3>
+                <p>
+                    Bright Future Institute provides quality education,
+                    professional training and career-oriented courses.
+                </p>
+            </div>
+
+            <div>
+                <h3>Experienced Faculty</h3>
+                <p>
+                    Our experienced faculty members guide students with
+                    practical knowledge and industry skills.
+                </p>
+            </div>
+
+            <div>
+                <h3>Career Support</h3>
+                <p>
+                    We provide placement guidance, interview preparation
+                    and career development support.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="section courses-section">
+        <h2>Our Courses</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>Full Stack Development</h3>
+                <p>HTML, CSS, JavaScript, Java, React and Database.</p>
+                <button onclick="showMessage('Full Stack Development')">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>Python Programming</h3>
+                <p>Python, Django, Data Science and Automation.</p>
+                <button onclick="showMessage('Python Programming')">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>AWS Cloud</h3>
+                <p>EC2, S3, RDS, VPC, IAM, Load Balancer and Cloud.</p>
+                <button onclick="showMessage('AWS Cloud')">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-card">
+                <h3>Cyber Security</h3>
+                <p>Networking, Linux, Security Fundamentals and Ethical Hacking.</p>
+                <button onclick="showMessage('Cyber Security')">
+                    Enroll Now
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Faculty -->
+    <section id="faculty" class="section">
+        <h2>Our Faculty</h2>
+
+        <div class="faculty-container">
+
+            <div class="faculty-card">
+                <div class="faculty-img">👨‍🏫</div>
+                <h3>Rahul Sharma</h3>
+                <p>Java & Full Stack Trainer</p>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-img">👩‍🏫</div>
+                <h3>Priya Patil</h3>
+                <p>Python & Data Science Trainer</p>
+            </div>
+
+            <div class="faculty-card">
+                <div class="faculty-img">👨‍💻</div>
+                <h3>Amit Joshi</h3>
+                <p>AWS & Cloud Trainer</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <input 
+                type="text" 
+                id="name" 
+                placeholder="Enter your name"
+                required
+            >
+
+            <input 
+                type="email" 
+                id="email" 
+                placeholder="Enter your email"
+                required
+            >
+
+            <input 
+                type="tel" 
+                id="phone" 
+                placeholder="Enter your phone number"
+                required
+            >
+
+            <textarea 
+                id="message" 
+                placeholder="Enter your message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+        <p id="formMessage"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Bright Future Institute. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
